@@ -2,6 +2,9 @@
 
 *From algebraic structure to observable behavior*
 
+**Framework and diagram** — [Hans Schenker](https://github.com/hansschenker)  
+**Analysis, worked examples and documentation** — [ChatGPT](https://chatgpt.com/) (OpenAI)
+
 A standalone edition of [CF-11 — The Five Levels of Reactive Computation](https://github.com/hansschenker/rxjs-cf/blob/main/docs/CF-11.md) · 17 December 2026  
 **Scope** — A method for describing and constructing reactive workflows, illustrated with RxJS 7.8.2.
 
